@@ -1,8 +1,22 @@
 # Flutter Signature Capture Widget
 
+![License](https://img.shields.io/badge/license-MIT-green)
+![Flutter](https://img.shields.io/badge/flutter-3.x-blue)
+![Platform](https://img.shields.io/badge/platform-iOS%20%7C%20Android-lightgrey)
+
 Widget en **Flutter** para capturar la firma de un usuario en dispositivos móviles, convertirla a **Base64** y enviarla a un **endpoint API en Laravel** mediante una solicitud **HTTP POST**.
 
 Este componente está diseñado para integrarse fácilmente en aplicaciones móviles que requieren **firma digital simple**, como confirmaciones, contratos, entregas o validaciones de usuario.
+
+---
+
+# Preview
+
+<p align="center">
+  <img src="assets/images/signature_example.jpeg" width="350"/>
+</p>
+
+Captura del widget de firma funcionando en dispositivo móvil.
 
 ---
 
@@ -48,7 +62,7 @@ flutter pub get
 
 ---
 
-# Estructura recomendada
+# Estructura recomendada del proyecto
 
 ```
 lib/
@@ -60,6 +74,10 @@ lib/
  │
  └── screens/
       └── signature_screen.dart
+
+assets/
+ └── images/
+      └── signature_example.png
 ```
 
 ---
@@ -69,7 +87,7 @@ lib/
 El widget enviará la firma al siguiente endpoint:
 
 ```
-POST https://api.alba.com/captura
+POST https://api.dominio.com/captura
 ```
 
 ### Body JSON
@@ -84,7 +102,7 @@ POST https://api.alba.com/captura
 
 # Uso del Widget
 
-Ejemplo simple de cómo integrar el widget dentro de una pantalla.
+Ejemplo simple de cómo integrar el widget dentro de una pantalla:
 
 ```dart
 import 'package:flutter/material.dart';
@@ -190,4 +208,8 @@ if (controller.isEmpty) {
 
 # Licencia
 
-Este ejemplo se proporciona únicamente como referencia para integrar captura de firmas en aplicaciones Flutter conectadas a APIs REST.
+Este proyecto está distribuido bajo la **Licencia MIT**.
+
+Puedes usar, modificar y distribuir el código libremente manteniendo el aviso de copyright.
+
+Ver el archivo `LICENSE` para más detalles.
